@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erreevn.github.io/sitemap.xml
