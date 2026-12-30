@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:01:37+07:00",
+  "updatedAt": "2026-12-31T06:48:50+07:00",
   "channels": {
     "tiktokMain": {
       "handle": "@erreevn",
@@ -14,10 +14,10 @@
       "handle": "@nhanerree",
       "name": "阮洪Nhân",
       "url": "https://www.tiktok.com/@nhanerree",
-      "followers": 100,
-      "followersFormatted": "100",
-      "likes": 5911,
-      "likesFormatted": "5,911"
+      "followers": 101,
+      "followersFormatted": "101",
+      "likes": 5924,
+      "likesFormatted": "5,924"
     },
     "youtube": {
       "channelId": "UCQ0jtEVeJTvFT6nNr_0QjcA",
@@ -26,7 +26,7 @@
       "url": "https://www.youtube.com/channel/UCQ0jtEVeJTvFT6nNr_0QjcA",
       "subscribers": 2300,
       "subscribersFormatted": "2,300",
-      "views": 1006361,
+      "views": 1006395,
       "viewsFormatted": "1M+",
       "videos": 35
     }
