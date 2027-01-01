@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:24:22+07:00",
+  "updatedAt": "2027-01-01T13:26:21+07:00",
   "channels": {
     "tiktokMain": {
       "handle": "@erreevn",
@@ -16,8 +16,8 @@
       "url": "https://www.tiktok.com/@nhanerree",
       "followers": 101,
       "followersFormatted": "101",
-      "likes": 5955,
-      "likesFormatted": "5,955"
+      "likes": 5991,
+      "likesFormatted": "5,991"
     },
     "youtube": {
       "channelId": "UCQ0jtEVeJTvFT6nNr_0QjcA",
@@ -26,7 +26,7 @@
       "url": "https://www.youtube.com/channel/UCQ0jtEVeJTvFT6nNr_0QjcA",
       "subscribers": 2300,
       "subscribersFormatted": "2,300",
-      "views": 1006621,
+      "views": 1006763,
       "viewsFormatted": "1M+",
       "videos": 35
     }
